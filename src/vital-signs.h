@@ -1,5 +1,5 @@
 #ifndef _VITALSIGNS_H
-#def _VITALSIGNS_H
+#define _VITALSIGNS_H
 
 float calcular_imc(float peso, float altura);
 
