@@ -7,15 +7,16 @@
 CC      = gcc
 CFLAGS  = -Wall -Wextra -shared -fPIC
 LIB     = libcalc.so
-SRC     = vital-signs.c
+SRC     = src/vital-signs.c
+OBJDIR = gui
 
 all: $(LIB)
 
 $(LIB): $(SRC)
-	$(CC) $(CFLAGS) -o $@ $<
+	$(CC) $(CFLAGS) -o $(OBJDIR)/$@ $<
 
 run: $(LIB)
-	python3 app.py
+	python3 gui/app.py
 
 clean:
 	rm -f $(LIB)
